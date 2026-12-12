@@ -8,7 +8,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 內容資料來自另一個 repo Austria-vault（Obsidian markdown，本機 `D:\奧地利-vault`），收藏/待辦狀態
 存 Cloudflare D1 做跨裝置同步；每日行程可在儀表板上編輯，餐廳／景點／購物／待辦／攻略可在儀表板上新增，都由 Worker commit 回 vault。
 
-行程：暫定 2027/06/14–06/30，維也納 3 → 格拉茨 1 → 鹽湖區（住 Bad Ischl）3 → 薩爾茲堡 2 →
+行程：暫定 2027/06/13–06/29，維也納 3 → 格拉茨 1 → 鹽湖區（住 Bad Ischl）3 → 薩爾茲堡 2 →
 因斯布魯克 2 → 慕尼黑 3 晚；維也納到因斯布魯克自駕，因斯布魯克到慕尼黑火車。
 
 - 網站：GitHub Pages `chougaku.github.io/Austria-web/`；Cloudflare Pages 專案 `austria`（選用）
