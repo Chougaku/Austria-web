@@ -64,6 +64,15 @@ describe('stayOfCity / totalNights', () => {
     expect(trip.stayOfCity('muenchen')).toBeUndefined();
     expect(trip.totalNights()).toBe(7);
   });
+  it('同城拆成兩段（市區＋機場）併成一段', () => {
+    const stays = [
+      { city: '慕尼黑', checkIn: '2027-06-25', checkOut: '2027-06-27', nights: 2, hotel: 'Hampton', booked: true, parking: '', note: '' },
+      { city: '慕尼黑機場', checkIn: '2027-06-27', checkOut: '2027-06-28', nights: 1, hotel: '', booked: false, parking: '', note: '' },
+    ];
+    expect(trip.stayOfCity('muenchen', stays)).toMatchObject({
+      checkIn: '2027-06-25', checkOut: '2027-06-28', nights: 3, booked: false,
+    });
+  });
 });
 
 describe('todayIndex', () => {

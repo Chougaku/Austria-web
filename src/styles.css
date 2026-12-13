@@ -558,7 +558,9 @@ a { color: var(--red); }
 .stay-city b { font-family: var(--serif); font-size: 16px; font-weight: 800; }
 .stay-en { font-size: 10px; letter-spacing: .18em; color: var(--brown); }
 .stay-meta { font-size: 12px; color: var(--brown-dk); margin-top: 2px; }
-.stay-status { justify-self: end; text-align: right; }
+.stay-status { justify-self: end; text-align: right; min-width: 0; }
+/* 飯店名很長（Hampton by Hilton Munich City Centre West），手機上徽章要能換行，不然會頂出卡片 */
+.stay-status .badge { white-space: normal; overflow-wrap: break-word; }
 .badge {
   display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .06em;
   border-radius: 4px; padding: 2px 7px; white-space: nowrap;

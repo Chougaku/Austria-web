@@ -8,7 +8,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 內容資料來自另一個 repo Austria-vault（Obsidian markdown，本機 `D:\奧地利-vault`），收藏/待辦狀態
 存 Cloudflare D1 做跨裝置同步；每日行程可在儀表板上編輯，餐廳／景點／購物／待辦／攻略可在儀表板上新增，都由 Worker commit 回 vault。
 
-行程：暫定 2027/06/13–06/29，維也納 3 → 格拉茨 1 → 鹽湖區（住 Bad Ischl）3 → 薩爾茲堡 2 →
+行程：暫定 2027/06/13–06/29，維也納 3 → 格拉茨 1 → 鹽湖區（住 Bad Goisern）3 → 薩爾茲堡 2 →
 因斯布魯克 2 → 慕尼黑 3 晚；維也納到因斯布魯克自駕，因斯布魯克到慕尼黑火車。
 
 - 網站：GitHub Pages `chougaku.github.io/Austria-web/`；Cloudflare Pages 專案 `austria`（選用）
@@ -69,7 +69,7 @@ Cloudflare 與 R2 設定。
 
 ### 城市與區域（`src/data/areas.ts`）
 
-- `CITIES`：6 座城市，**依行程順序**；路線圖、路線區域列、地圖連線都照這個順序。`base` 標住宿所在區（鹽湖區住巴德伊舍）。
+- `CITIES`：6 座城市，**依行程順序**；路線圖、路線區域列、地圖連線都照這個順序。`base` 標住宿所在區（鹽湖區住巴德戈伊瑟恩 Bad Goisern）。
 - `AREAS`：每城一個 `isCity` 區（名稱＝城市名＝市中心/老城）＋城內分區與周邊一日遊點。`name` 就是實體 `area`、
   每日行程 `> 區域：` 的值；`town` 是 Google 地圖搜尋補的拉丁地名。
 - `matchArea`：同一段文字**先找分區、找不到才退回城市**（地址最後一定寫城市名）；同層取最後出現的地名。

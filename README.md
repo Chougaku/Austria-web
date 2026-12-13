@@ -3,8 +3,8 @@
 歐式護照風的奧地利＋慕尼黑旅遊儀表板（以 [Osaka-web](https://github.com/hsjinde/Osaka-web) 為範本）。
 內容來自 Austria-vault（Obsidian），收藏與待辦狀態存 Cloudflare D1 跨裝置同步。
 
-暫定 2027/06/13 出發、06/29 回到台灣：維也納 3 晚 → 格拉茨 1 晚 → 鹽湖區（Bad Ischl）3 晚 →
-薩爾茲堡 2 晚 → 因斯布魯克 2 晚 → 慕尼黑 3 晚。維也納到因斯布魯克自駕，因斯布魯克到慕尼黑搭火車。
+暫定 2027/06/13 出發、06/29 回到台灣：維也納 3 晚 → 格拉茨 1 晚 → 鹽湖區（Bad Goisern）3 晚 →
+薩爾茲堡 2 晚 → 因斯布魯克 2 晚 → 慕尼黑 3 晚（最後一晚住機場）。維也納到因斯布魯克自駕，因斯布魯克到慕尼黑搭火車。
 
 **網站：** GitHub Pages `https://chougaku.github.io/Austria-web/`（Cloudflare Pages 設定好後另有 `austria.pages.dev` 或自訂網域）
 

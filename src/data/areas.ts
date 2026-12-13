@@ -15,7 +15,7 @@ export interface CityInfo {
   country: 'AT' | 'DE';
   lat: number;
   lng: number;
-  /** 住宿所在的區域，不是市中心那一區時才填（鹽湖區住 Bad Ischl）。 */
+  /** 住宿所在的區域，不是市中心那一區時才填（鹽湖區住 Bad Goisern）。 */
   base?: string;
 }
 
@@ -23,7 +23,7 @@ export interface CityInfo {
 export const CITIES: CityInfo[] = [
   { key: 'wien', name: '維也納', en: 'WIEN', stamp: 'WIEN', country: 'AT', lat: 48.2085, lng: 16.3730 },
   { key: 'graz', name: '格拉茨', en: 'GRAZ', stamp: 'GRAZ', country: 'AT', lat: 47.0709, lng: 15.4383 },
-  { key: 'ischl', name: '鹽湖區', en: 'SALZKAMMERGUT', stamp: 'BAD ISCHL', country: 'AT', lat: 47.7116, lng: 13.6194, base: '巴德伊舍' },
+  { key: 'ischl', name: '鹽湖區', en: 'SALZKAMMERGUT', stamp: 'BAD GOISERN', country: 'AT', lat: 47.7116, lng: 13.6194, base: '巴德戈伊瑟恩' },
   { key: 'salzburg', name: '薩爾茲堡', en: 'SALZBURG', stamp: 'SALZBURG', country: 'AT', lat: 47.7990, lng: 13.0450 },
   { key: 'innsbruck', name: '因斯布魯克', en: 'INNSBRUCK', stamp: 'INNSBRUCK', country: 'AT', lat: 47.2687, lng: 11.3932 },
   { key: 'muenchen', name: '慕尼黑', en: 'MÜNCHEN', stamp: 'MÜNCHEN', country: 'DE', lat: 48.1374, lng: 11.5755 },
@@ -127,7 +127,7 @@ export const AREAS: AreaInfo[] = [
     aliases: ['埃根堡', 'eggenberg'],
   },
 
-  // ── 鹽湖區（住 Bad Ischl）──────────────────────────────────────────
+  // ── 鹽湖區（住 Bad Goisern）────────────────────────────────────────
   {
     name: '鹽湖區', en: 'SALZKAMMERGUT', city: 'ischl', isCity: true, town: 'Salzkammergut',
     pts: '沃夫岡湖・哈修塔特湖・特勞恩湖',
@@ -139,6 +139,12 @@ export const AREAS: AreaInfo[] = [
     pts: '皇帝別墅・Zauner 甜點・溫泉',
     lat: 47.7116, lng: 13.6194,
     aliases: ['巴德伊舍', '伊舍', 'bad ischl', 'ischl', 'kaiservilla', '皇帝別墅', 'zauner'],
+  },
+  {
+    name: '巴德戈伊瑟恩', en: 'BAD GOISERN', city: 'ischl', town: 'Bad Goisern am Hallstättersee',
+    pts: '住宿・哈修塔特湖北端的小鎮',
+    lat: 47.6425, lng: 13.6161,
+    aliases: ['巴德戈伊瑟恩', '戈伊瑟恩', 'bad goisern', 'goisern', 'vieh heli'],
   },
   {
     name: '哈修塔特', en: 'HALLSTATT', city: 'ischl', town: 'Hallstatt',

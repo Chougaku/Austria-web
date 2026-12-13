@@ -76,6 +76,8 @@ describe('matchCity / cityOfArea', () => {
   });
   it('任意文字對應城市', () => {
     expect(matchCity('Bad Ischl')?.name).toBe('鹽湖區');
+    expect(matchCity('Au 17, 4822 Bad Goisern am Hallstättersee')?.name).toBe('鹽湖區');
+    expect(matchCity('慕尼黑機場')?.name).toBe('慕尼黑');
     expect(matchCity('München Hbf')?.name).toBe('慕尼黑');
     expect(matchCity('台灣')).toBeUndefined();
   });

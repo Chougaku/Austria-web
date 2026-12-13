@@ -34,8 +34,17 @@ export function legsOn(iso: string | null, legs: Leg[] = overview.legs): Leg[] {
   return iso ? legs.filter((l) => l.date === iso) : [];
 }
 
+/** 一座城住的那幾晚。同城拆成好幾段（慕尼黑市區＋搭機前一晚住機場）就併成一段：
+    第一段入住到最後一段退房、晚數相加，全部訂好才算已訂。 */
 export function stayOfCity(city: CityKey, stays: Stay[] = overview.stays): Stay | undefined {
-  return stays.find((s) => matchCity(s.city)?.key === city);
+  const mine = stays.filter((s) => matchCity(s.city)?.key === city);
+  if (mine.length <= 1) return mine[0];
+  return {
+    ...mine[0],
+    checkOut: mine[mine.length - 1].checkOut,
+    nights: mine.reduce((n, s) => n + s.nights, 0),
+    booked: mine.every((s) => s.booked),
+  };
 }
 
 /** 依行程順序相鄰兩城之間的移動；總覽沒寫的段落 leg 為 undefined。 */
